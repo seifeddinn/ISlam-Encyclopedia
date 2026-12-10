@@ -1,0 +1,17 @@
+// Vercel Web Analytics initialization
+// This script injects Vercel Analytics for tracking page views and web vitals
+(function() {
+  // Check if analytics is already loaded
+  if (window.va) return;
+  
+  // Create the analytics queue
+  window.va = window.va || function () { 
+    (window.vaq = window.vaq || []).push(arguments); 
+  };
+  
+  // Load the Vercel Analytics script
+  var script = document.createElement('script');
+  script.defer = true;
+  script.src = '/_vercel/insights/script.js';
+  document.head.appendChild(script);
+})();

@@ -1,0 +1,29 @@
+{
+  "name": "islam-encyclopedia",
+  "version": "1.0.0",
+  "description": "الموسوعة الإسلامية الشاملة - Comprehensive Islamic Encyclopedia",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seifeddinn/ISlam-Encyclopedia.git"
+  },
+  "keywords": [
+    "islam",
+    "quran",
+    "hadith",
+    "encyclopedia",
+    "islamic-resources"
+  ],
+  "author": "seifeddinn",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/seifeddinn/ISlam-Encyclopedia/issues"
+  },
+  "homepage": "https://github.com/seifeddinn/ISlam-Encyclopedia#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

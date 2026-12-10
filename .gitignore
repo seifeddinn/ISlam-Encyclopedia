@@ -19,8 +19,6 @@ prepare_www.js
 create_icons.js
 update_android_icons.js
 capacitor.config.json
-package.json
-package-lock.json
 
 # Duplicates
 seraah.html
